@@ -36,7 +36,7 @@ const WORKS = [
     art: "frame",
   },
   {
-    title: "The Holy Face",
+    title: "Visage",
     subtitle: "crayon line drawing",
     year: "2026",
     medium: "digital crayon",
@@ -96,7 +96,7 @@ const WORKS = [
     "art": "frame"
   },
   {
-    "title": "Grid Portrait",
+    "title": "Jesus",
     "year": "2026",
     "medium": "grid drawing",
     "for": "personal",
