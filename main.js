@@ -36,12 +36,12 @@ const WORKS = [
     art: "frame",
   },
   {
-    title: "Quiet Face",
+    title: "The Holy Face",
     subtitle: "crayon line drawing",
     year: "2026",
     medium: "digital crayon",
     for: "personal",
-    text: "One red line, eyes closed. Drawn in a single sitting and left alone afterwards — no cleaning, no second pass. Somewhere between a mask, a saint and a tired man on the metro.",
+    text: "The face of Christ, eyes closed, traced in a single red line.",
     image: "assets/works/w2.jpg",
     art: "blend",
   },
@@ -50,10 +50,45 @@ const WORKS = [
     subtitle: "dry brush / silhouette",
     year: "2026",
     medium: "digital brush, vector",
-    for: "print series",
+    for: "echotypes",
     text: "Two shapes leaning into each other until they become one animal with eight legs. First as fast, wet black brush strokes, then cut down to a flat silhouette with long stiff legs.",
     images: ["assets/works/w3.jpg", "assets/works/w3b.jpg"],
     art: "blend",
+  },
+  {
+    "title": "Red Field",
+    "subtitle": "abstract study",
+    "text": "Fine looping lines gather around a single black stroke in a white clearing.",
+    "image": "assets/works/red-field.jpeg",
+    "art": "frame"
+  },
+  {
+    "title": "Silhouette in Red",
+    "subtitle": "silhouette study",
+    "text": "A dark figure stands inside a narrow red shape.",
+    "image": "assets/works/silhouette-in-red.jpeg",
+    "art": "frame"
+  },
+  {
+    "title": "Red Glove",
+    "subtitle": "gesture study",
+    "text": "An open palm in a red glove rises from a black cuff.",
+    "image": "assets/works/red-glove.webp",
+    "art": "frame"
+  },
+  {
+    "title": "Crosswind",
+    "subtitle": "line drawing",
+    "text": "Long strokes stream from a standing figure. A horse runs across the open space beside it.",
+    "image": "assets/works/crosswind.jpeg",
+    "art": "frame"
+  },
+  {
+    "title": "Grid Portrait",
+    "subtitle": "portrait study",
+    "text": "A face emerges from offset black squares on a textured ground.",
+    "image": "assets/works/grid-portrait.webp",
+    "art": "frame"
   },
 ];
 
@@ -168,11 +203,11 @@ function workHTML(w, i) {
         <p class="pg-num">№ ${pad(n)}</p>
         <h3 class="pg-title">${esc(w.title)}</h3>
         <p class="pg-sub">${esc(w.subtitle)}</p>
-        <div class="plaque" style="--plq:url(${PLAQUES[i % PLAQUES.length]});--tilt:${TILTS[i % TILTS.length]}deg">
+        ${w.year ? `<div class="plaque" style="--plq:url(${PLAQUES[i % PLAQUES.length]});--tilt:${TILTS[i % TILTS.length]}deg">
           <p><b>year</b> ${esc(w.year)}</p>
           <p><b>medium</b> ${esc(w.medium)}</p>
           <p><b>for</b> ${esc(w.for)}</p>
-        </div>
+        </div>` : ""}
         <p class="desc">${esc(w.text)}</p>
       </div>
       <figure class="work__art work__art--${w.art}">
