@@ -57,6 +57,9 @@ const WORKS = [
   },
   {
     "title": "Red Field",
+    "year": "2026",
+    "medium": "abstract drawing",
+    "for": "personal",
     "subtitle": "abstract study",
     "text": "Fine looping lines gather around a single black stroke in a white clearing.",
     "image": "assets/works/red-field.jpeg",
@@ -64,6 +67,9 @@ const WORKS = [
   },
   {
     "title": "Silhouette in Red",
+    "year": "2026",
+    "medium": "silhouette",
+    "for": "personal",
     "subtitle": "silhouette study",
     "text": "A dark figure stands inside a narrow red shape.",
     "image": "assets/works/silhouette-in-red.jpeg",
@@ -71,6 +77,9 @@ const WORKS = [
   },
   {
     "title": "Red Glove",
+    "year": "2026",
+    "medium": "illustration",
+    "for": "personal",
     "subtitle": "gesture study",
     "text": "An open palm in a red glove rises from a black cuff.",
     "image": "assets/works/red-glove.webp",
@@ -78,6 +87,9 @@ const WORKS = [
   },
   {
     "title": "Crosswind",
+    "year": "2026",
+    "medium": "line drawing",
+    "for": "personal",
     "subtitle": "line drawing",
     "text": "Long strokes stream from a standing figure. A horse runs across the open space beside it.",
     "image": "assets/works/crosswind.jpeg",
@@ -85,6 +97,9 @@ const WORKS = [
   },
   {
     "title": "Grid Portrait",
+    "year": "2026",
+    "medium": "grid drawing",
+    "for": "personal",
     "subtitle": "portrait study",
     "text": "A face emerges from offset black squares on a textured ground.",
     "image": "assets/works/grid-portrait.webp",
